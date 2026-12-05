@@ -56,8 +56,8 @@ export function Footer() {
                   ))
                 ) : (
                   <li>
-                    <Link href={section.href!} className="text-sm text-white/80 transition-colors duration-300 hover:text-white">
-                      {section.title}
+                    <Link href={section.href!} className="text-sm text-white/90 transition-colors duration-300 hover:text-white">
+                      {section.linkLabel ?? section.title}
                     </Link>
                   </li>
                 )}
