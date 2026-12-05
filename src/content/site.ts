@@ -40,7 +40,7 @@ export const navigation: { mainNav: NavItem[]; footerNav: Record<string, Array<{
         { title: 'Our Partners', href: '/resources/partners' },
       ],
     },
-    { title: 'EQUITY ARCHIVE', href: '/resources/archive' },
+    { title: 'EQUITY ARCHIVE', href: '/resources/archive', linkLabel: 'Equity Archive' },
     {
       title: 'GET INVOLVED',
       submenu: [

@@ -133,6 +133,8 @@ export interface TimelineEvent {
 export interface NavItem {
   title: string;
   href?: string;
+  /** Normal-case link text for a single-link section in the footer. */
+  linkLabel?: string;
   submenu?: Array<{ title: string; href: string }>;
 }
 
