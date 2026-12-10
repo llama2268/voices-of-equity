@@ -188,14 +188,26 @@ const NavBar = () => {
               <div key={item.title} className="group relative">
                 {item.submenu ? (
                   <>
-                    <button
-                      className={`inline-flex items-center px-3 py-2 font-display text-[15px] font-semibold tracking-wide transition-colors duration-200 ${linkBase} ${typeShadow}`}
-                    >
-                      {item.title}
-                      <svg className="ml-1 h-3 w-3 opacity-60" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                      </svg>
-                    </button>
+                    {(() => {
+                      const cls = `inline-flex items-center px-3 py-2 font-display text-[15px] font-semibold tracking-wide transition-colors duration-200 ${
+                        item.href && pathname === item.href ? linkActive : linkBase
+                      } ${typeShadow}`;
+                      const label = (
+                        <>
+                          {item.title}
+                          <svg className="ml-1 h-3 w-3 opacity-60" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                          </svg>
+                        </>
+                      );
+                      return item.href ? (
+                        <Link href={item.href} className={cls}>
+                          {label}
+                        </Link>
+                      ) : (
+                        <button className={cls}>{label}</button>
+                      );
+                    })()}
                     <div className="invisible absolute left-0 mt-0 w-52 pt-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100">
                       <div className="overflow-hidden rounded-2xl bg-white p-1.5 shadow-[0_18px_40px_rgba(14,26,51,0.16)]">
                         {item.submenu.map((sub) => (

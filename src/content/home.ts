@@ -19,7 +19,7 @@ export const homePage = {
     ]
   },
   mission: {
-    quote: "To educate, inspire, and empower communities and future healthcare leaders on health equity issues through impactful content, storytelling, and actionable community-based initiatives",
+    quote: "To educate, inspire, and empower communities and future healthcare leaders on health equity issues through impactful content, storytelling, and actionable community-based initiatives.",
     body: "Integral to the mission of Voices of Equity is education and outreach. Through our chapters across undergraduate institutions we empower students to gain hands-on experience in the fight against health disparities. All of our chapters are led by undergraduates and managed by the Voices of Equity National Chapter Leader. Chapters are dedicated to on the ground work, combating health disparities through educational, philanthropic, and outreach efforts."
   },
   initiatives: [
