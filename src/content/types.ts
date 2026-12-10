@@ -224,3 +224,67 @@ export interface StatementPageContent {
   signature: string
   date: string
 }
+
+/* ── Equity Archive ─────────────────────────────────────────────────────
+   Topics shown as tiles; each opens a module page listing its resources
+   in teaching order. A resource with nothing to show yet (no video, file
+   or article behind it) is listed as "coming soon". */
+export interface ArchiveVersion {
+  /** e.g. "Interactive", "Lecture 1", "Lecture 2" */
+  label: string;
+  file: string;
+}
+
+export interface ArchiveResource {
+  id: string;
+  title: string;
+  kind: "video" | "presentation" | "article" | "activity";
+  description?: string;
+  /** YouTube video id */
+  videoId?: string;
+  /** Any other embeddable player (e.g. a Drive preview link) */
+  embedUrl?: string;
+  /** Slide decks / PDFs; more than one entry shows a version switcher */
+  versions?: ArchiveVersion[];
+  /** On-site article */
+  href?: string;
+}
+
+export interface ArchiveTopic {
+  slug: string;
+  title: string;
+  description: string;
+  resources: ArchiveResource[];
+}
+
+export interface ArchiveFeatured {
+  id: string;
+  /** e.g. "NHEW 2026 · Keynote" */
+  event: string;
+  title: string;
+  featuring: string;
+  description: string;
+  videoId?: string;
+}
+
+export type CbiRegion = "Northeast" | "South" | "Midwest" | "West Coast" | "International";
+
+export interface CbiEntry {
+  id: string;
+  chapter: string;
+  region: CbiRegion;
+  /** One of the CBI priority themes */
+  priority: string;
+  /** Shown first, with partner and concrete work */
+  spotlight?: boolean;
+  partner?: string;
+  summary: string;
+}
+
+export interface ArchiveArticleContent {
+  title: string;
+  subtitle: string;
+  author: string;
+  date: string;
+  sections: ArticleSection[];
+}
