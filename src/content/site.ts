@@ -40,7 +40,16 @@ export const navigation: { mainNav: NavItem[]; footerNav: Record<string, Array<{
         { title: 'Our Partners', href: '/resources/partners' },
       ],
     },
-    { title: 'EQUITY ARCHIVE', href: '/resources/archive' },
+    {
+      title: 'EQUITY ARCHIVE',
+      href: '/resources/archive',
+      submenu: [
+        { title: 'Featured', href: '/resources/archive#featured' },
+        { title: 'CBI Archive', href: '/resources/archive#cbi-archive' },
+        { title: 'Educational Topics', href: '/resources/archive#educational-topics' },
+        { title: 'B.A.D. Documentary', href: '/resources/archive#documentary' },
+      ],
+    },
     {
       title: 'GET INVOLVED',
       submenu: [
@@ -69,7 +78,7 @@ export const navigation: { mainNav: NavItem[]; footerNav: Record<string, Array<{
 }
 
 export const footer = {
-  tagline: "Building a more equitable future together",
+  tagline: "Building a more equitable future, together",
   newsletter: {
     title: "Stay Updated",
     description: "Join our newsletter to receive updates about our work and impact.",
