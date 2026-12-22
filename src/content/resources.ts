@@ -203,6 +203,7 @@ export const resourcesPage = {
         featuring: "Dr. Martin Shapiro, Weill Cornell Medicine",
         description:
           "Learn about the current state of healthcare in America and what future health professionals can do to improve the system.",
+        videoId: "DVE6__7NGM8",
       },
       {
         id: "nhew-2026-panel",
@@ -211,6 +212,7 @@ export const resourcesPage = {
         featuring: "National Health Equity Week 2026 expert panel",
         description:
           "Experts from medicine and patient advocacy discuss how health inequities shape cardiovascular risk, care, and recovery.",
+        videoId: "fo7Do--5EqE",
       },
     ] satisfies ArchiveFeatured[],
     topics: [
